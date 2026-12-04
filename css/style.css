@@ -37,7 +37,7 @@
 .card .quiz #answer-buttons {
 
 }
-.card .quiz #answer-buttons .btn {
+.btn {
     outline: none;
     border: none;
     background-color: #fff;
@@ -51,9 +51,12 @@
     cursor: pointer;
     transition: all 0.3s;
 }
-.card .quiz #answer-buttons .btn:hover {
+.btn:hover:not([disabled]) {
     background-color: #222;
     color: #fff;
+}
+.btn:disabled {
+    cursor: no-drop;
 }
 .card .quiz #next {
     outline: none;
@@ -67,4 +70,10 @@
     cursor: pointer;
     margin: 30px auto 0;
     display: none;
+}
+.correct {
+    background-color: #9aeabc;
+}
+.incorrect {
+    background-color: #ff9393;
 }
