@@ -6,8 +6,65 @@
     font-family: "Poppins", sans-serif;
 }
 .container {
-    background-color: blue;
+    background-color: #001e4d;
     width: 100%;
     min-height: 100vh;
     padding: 10px;
+}
+.card {
+    width: 90%;
+    max-width: 600px;
+    background-color: #fff;
+    margin: 100px auto 50px;
+    border-radius: 20px;
+    padding: 20px;
+}
+.card h1 {
+    color: #001e4d;
+    font-size: 25px;
+    font-weight: 600;
+    border-bottom: 2px solid #333;
+    padding-bottom: 16px;
+}
+.card .quiz {
+    padding: 20px 0;
+}
+.card .quiz #question {
+    font-size: 18px;
+    font-weight: 600;
+    color: #001e4d;
+}
+.card .quiz #answer-buttons {
+
+}
+.card .quiz #answer-buttons .btn {
+    outline: none;
+    border: none;
+    background-color: #fff;
+    font-weight: 500;
+    width: 100%;
+    border: 1px solid #222 ;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.card .quiz #answer-buttons .btn:hover {
+    background-color: #222;
+    color: #fff;
+}
+.card .quiz #next {
+    outline: none;
+    border: none;
+    background-color: #001e4d;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    width: 150px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 30px auto 0;
+    display: none;
 }
